@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OmniMap privacy policy · Политика конфиденциальности OmniMap</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fff; --fg: #1d2b30; --muted: #52646b; --line: #d5dfe2; --link: #00647a; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #14201f; --fg: #e6eeef; --muted: #a3b5ba; --line: #32464b; --link: #6fd0e2; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 1rem/1.6 system-ui, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+  nav { margin-bottom: 2rem; }
+  h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 .5rem; }
+  h2 { font-size: 1.2rem; line-height: 1.3; margin: 2rem 0 .5rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: .5rem; }
+  a { color: var(--link); overflow-wrap: anywhere; }
+  .meta { color: var(--muted); }
+  section[lang="ru"] { border-top: 1px solid var(--line); margin-top: 4rem; padding-top: 3rem; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#en">English</a> · <a href="#ru" lang="ru">Русский</a></nav>
+
+<section id="en" lang="en">
+<h1>OmniMap privacy policy</h1>
+<p class="meta">For the OmniMap extension for Chrome and Firefox. Effective from 22 December 2026</p>
+
+<p>OmniMap plans walking routes that take the weather into account. It has no accounts, no ads and no analytics, and there is no OmniMap server. The developer does not receive your searches, location or routes. To work, the extension sends some data directly from your browser to the independent services listed below.</p>
+
+<h2>What stays in your browser</h2>
+<p>Your preferences and recent places are saved on your device in the extension's local storage (<code>storage.local</code>). Recent places can include addresses you searched for. They are not synced or sent to the developer. They stay there until you clear them in OmniMap or remove the extension.</p>
+<p>OmniMap also keeps downloaded street and map data for the areas of your recent routes in the browser's cache (up to 60 MB), so that it does not have to download them again. These areas show roughly where you planned to walk. They are removed when you clear the data in OmniMap or remove the extension. Copies in memory disappear when you close the panel. In Firefox, OmniMap does not run in private windows.</p>
+
+<h2>Your location</h2>
+<p>OmniMap reads your device's location only when you click “my location”. It reads it once per click and does not follow you as you walk. You grant the location permission when you install the extension: Chrome shows it as “Detect your physical location”, Firefox as “Access your location”. After that, the browser may not ask again when you click. The browser works out the position itself and may use a location service from its maker, Google or your operating system to do so.</p>
+<p>The position becomes the start or end of your walk. Rounded coordinates go to the street and weather services below, and the map area around it is requested from the map service. It is not sent to the place search and is not saved in recent places. If you open the route in Google Maps, Google receives it as part of the route.</p>
+
+<h2>What is sent, and to whom</h2>
+<p>Requests go straight from your browser to these services over an encrypted connection (HTTPS). Like any website you visit, each service also sees your IP address and standard technical details such as your browser type. Each one handles this data under its own rules.</p>
+<ul>
+  <li><strong>Photon, run by komoot</strong> (place search). Receives the text you type in the search box, the language, and the map position rounded to about 10 kilometres, to show nearby results first. When you pick a point on the map, it receives the exact point, to find its address. <a href="https://photon.komoot.io/">Terms of use</a> · <a href="https://www.komoot.com/privacy">komoot privacy policy</a> (written for komoot's own website and apps; Photon does not publish a separate one)</li>
+  <li><strong>overpass.private.coffee</strong>, run by Private.coffee, Austria (streets, cover, lighting, trees and stops from OpenStreetMap). Receives your start and destination rounded to about 100 metres, and the size of the area around them. If it does not answer, OmniMap builds the route on your device from OpenFreeMap map tiles instead. <a href="https://overpass.private.coffee/">Terms and privacy policy</a></li>
+  <li><strong>OpenFreeMap</strong> (the background map, buildings and parks, and streets when the street server does not answer). Receives requests for the map area on your screen and the area around your route. <a href="https://openfreemap.org/tos/">Terms</a> · <a href="https://openfreemap.org/privacy/">Privacy policy</a></li>
+  <li><strong>Open-Meteo</strong> (weather forecast). Receives the coordinates of the place you need a forecast for, rounded to about 1 kilometre. Its policy says that server logs may contain coordinates and are deleted after 90 days. <a href="https://open-meteo.com/en/terms">Terms and privacy policy</a></li>
+  <li><strong>Google Maps</strong>, only if you click “Open in Google Maps”. Google then receives the start, the destination and points along the route, and its page opens in your browser. Nothing is sent to Google Maps without that click. <a href="https://policies.google.com/privacy">Google privacy policy</a></li>
+</ul>
+
+<h2>How the data is used</h2>
+<p>Only to provide what you asked for: finding places, drawing the map, showing the weather and calculating walking routes. OmniMap does not sell data, use it for advertising, build profiles or use it to assess creditworthiness. It does not read the content of the pages you visit or your browsing history.</p>
+<p>OmniMap's use of user data complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">Chrome Web Store User Data Policy</a>, including the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Limited Use requirements</a>, and with Mozilla's <a href="https://extensionworkshop.com/documentation/publish/add-on-policies/">Add-on Policies</a>.</p>
+
+<h2>Your choices</h2>
+<ul>
+  <li>You can plan routes without “my location” by typing a place or choosing a point on the map.</li>
+  <li>You can clear saved preferences, recent places and downloaded areas in OmniMap. Removing the extension deletes them too.</li>
+  <li>The developer holds no data about you, so there is nothing for the developer to look up or delete. For data in a service's logs, contact that service using the links above.</li>
+</ul>
+
+<h2>Changes</h2>
+<p>If the extension starts to handle data differently, this page will be updated first and the date above will change. Significant changes will also be shown in the extension.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:mr.eugenedyl@gmail.com">mr.eugenedyl@gmail.com</a></p>
+</section>
+
+<section id="ru" lang="ru">
+<h1>Политика конфиденциальности OmniMap</h1>
+<p class="meta">Для расширения OmniMap в Chrome и Firefox. Действует с 22 декабря 2026 года</p>
+
+<p>OmniMap строит пешие маршруты с учётом погоды. В нём нет аккаунтов, рекламы и аналитики, и у OmniMap нет своего сервера. Разработчик не получает ваши поисковые запросы, местоположение и маршруты. Для работы расширение отправляет часть данных напрямую из вашего браузера в независимые сервисы, перечисленные ниже.</p>
+
+<h2>Что остаётся в браузере</h2>
+<p>Настройки и недавние места сохраняются на вашем устройстве, в локальном хранилище расширения (<code>storage.local</code>). Среди недавних мест могут быть адреса, которые вы искали. Они не синхронизируются и не отправляются разработчику. Они хранятся, пока вы не очистите их в OmniMap или не удалите расширение.</p>
+<p>Ещё OmniMap хранит в кеше браузера загруженные улицы и карту для районов недавних маршрутов (до 60 МБ), чтобы не скачивать их заново. По этим районам примерно видно, где вы собирались гулять. Они удаляются, когда вы очищаете данные в OmniMap или удаляете расширение. Копии в памяти исчезают, когда вы закрываете панель. В приватных окнах Firefox расширение не работает.</p>
+
+<h2>Ваше местоположение</h2>
+<p>OmniMap узнаёт местоположение устройства, только когда вы нажимаете «моё местоположение». Он делает это один раз за нажатие и не следит за вами во время прогулки. Доступ к местоположению вы разрешаете при установке расширения: браузер предупреждает об этом (в английской версии Chrome — «Detect your physical location», в Firefox — «Access your location»). После этого при нажатии браузер может не спрашивать повторно. Положение определяет сам браузер; для этого он может обращаться к службе геолокации своего разработчика, Google или вашей операционной системы.</p>
+<p>Эта точка становится началом или концом прогулки. Округлённые координаты уходят в перечисленные ниже сервисы улиц и погоды, а у сервиса карты запрашивается участок вокруг неё. В поиск мест она не отправляется и среди недавних мест не сохраняется. Если вы откроете маршрут в Google Maps, Google получит её вместе с маршрутом.</p>
+
+<h2>Что и кому отправляется</h2>
+<p>Запросы идут напрямую из вашего браузера по защищённому соединению (HTTPS). Как и любой сайт, каждый сервис также видит ваш IP-адрес и обычные технические данные, например тип браузера. Каждый сервис обрабатывает их по своим правилам.</p>
+<ul>
+  <li><strong>Photon, сервис компании komoot</strong> (поиск мест). Получает текст из строки поиска, язык и положение карты, округлённое примерно до 10 километров, чтобы сначала показать ближайшие результаты. Когда вы выбираете точку на карте, получает точные координаты этой точки, чтобы найти её адрес. <a href="https://photon.komoot.io/">Условия использования</a> · <a href="https://www.komoot.com/privacy">Политика конфиденциальности komoot</a> (написана для сайта и приложений komoot; отдельной политики у Photon нет)</li>
+  <li><strong>overpass.private.coffee</strong>, организация Private.coffee, Австрия (улицы, укрытия, освещение, деревья и полезные места из OpenStreetMap). Получает начало и конец пути, округлённые примерно до 100 метров, и размер района вокруг них. Если сервер не отвечает, OmniMap строит маршрут на вашем устройстве по тайлам карты OpenFreeMap. <a href="https://overpass.private.coffee/">Условия и политика конфиденциальности</a></li>
+  <li><strong>OpenFreeMap</strong> (карта-подложка, здания и парки, а также улицы, если сервер улиц не отвечает). Получает запросы на участок карты, который у вас на экране, и на район вокруг маршрута. <a href="https://openfreemap.org/tos/">Условия</a> · <a href="https://openfreemap.org/privacy/">Политика конфиденциальности</a></li>
+  <li><strong>Open-Meteo</strong> (прогноз погоды). Получает координаты места, для которого нужен прогноз, округлённые примерно до 1 километра. По правилам сервиса, в журналах сервера могут быть координаты, журналы удаляются через 90 дней. <a href="https://open-meteo.com/en/terms">Условия и политика конфиденциальности</a></li>
+  <li><strong>Google Maps</strong>, только если вы нажмёте «Открыть в Google Maps». Тогда Google получит начало, конец и точки по пути, и в браузере откроется его страница. Без этого нажатия в Google Maps ничего не отправляется. <a href="https://policies.google.com/privacy">Политика конфиденциальности Google</a></li>
+</ul>
+
+<h2>Как используются данные</h2>
+<p>Только для того, о чём вы попросили: найти место, показать карту и погоду, рассчитать пеший маршрут. OmniMap не продаёт данные, не использует их для рекламы, не составляет профили и не оценивает по ним кредитоспособность. Он не читает содержимое страниц, которые вы открываете, и историю браузера.</p>
+<p>OmniMap использует данные пользователей в соответствии с <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">правилами Chrome Web Store о данных пользователей</a>, включая <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">требования об ограниченном использовании (Limited Use)</a> и с <a href="https://extensionworkshop.com/documentation/publish/add-on-policies/">правилами Mozilla для дополнений</a>.</p>
+
+<h2>Что вы можете сделать</h2>
+<ul>
+  <li>Строить маршруты без функции «моё местоположение»: введите место или выберите точку на карте.</li>
+  <li>Очистить настройки, недавние места и загруженные районы в OmniMap. При удалении расширения они тоже удаляются.</li>
+  <li>У разработчика нет данных о вас, поэтому ему нечего искать или удалять. По поводу данных в журналах сервисов обращайтесь в эти сервисы по ссылкам выше.</li>
+</ul>
+
+<h2>Изменения</h2>
+<p>Если расширение начнёт иначе работать с данными, сначала обновится эта страница и изменится дата вверху. О существенных изменениях сообщит и само расширение.</p>
+
+<h2>Контакт</h2>
+<p><a href="mailto:mr.eugenedyl@gmail.com">mr.eugenedyl@gmail.com</a></p>
+</section>
+</main>
+</body>
+</html>
